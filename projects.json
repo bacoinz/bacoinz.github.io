@@ -66,6 +66,13 @@
       "icon": "docs/screenshots/icon.png",
       "description": "A tiny native Windows tray app to monitor any USB UPS: status, events, energy report and safe shutdown, in ~23 MB of RAM.",
       "description_pt": "Uma pequena app nativa de bandeja do Windows para monitorizar qualquer UPS USB: estado, eventos, relatório de energia e encerramento seguro, com ~23 MB de RAM."
+    },
+    "Windhawk-Tray-EQ": {
+      "category": "app",
+      "title": "Tray EQ",
+      "icon": null,
+      "description": "Lightweight, free system-wide equalizer for Windows with tray icon and monitor correction (Windhawk mod).",
+      "description_pt": "Equalizador gratuito e leve para todo o sistema no Windows, com ícone na bandeja e correção de monitor (mod do Windhawk)."
     }
   },
   "fallback": [
@@ -119,6 +126,15 @@
         "events.png",
         "config.png",
         "ups.png"
+      ]
+    },
+    {
+      "name": "Windhawk-Tray-EQ",
+      "branch": "main",
+      "has_pages": false,
+      "homepage": "",
+      "shots": [
+        "cover.png"
       ]
     },
     {
