@@ -308,7 +308,7 @@
         category: o.category || 'app',
         description: o.description || r.description || '',
         description_pt: o.description_pt || '',
-        iconUrl: o.icon ? raw(r.name, r.branch || 'main', o.icon) : '',
+        iconUrl: o.icon && o.icon.startsWith('img/') ? o.icon : o.icon ? raw(r.name, r.branch || 'main', o.icon) : '',
         shots: buildPaths(r.shots || [], o.cover)
       };
     }).filter(Boolean);

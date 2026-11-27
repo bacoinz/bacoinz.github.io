@@ -70,7 +70,7 @@
     "Windhawk-Tray-EQ": {
       "category": "app",
       "title": "Tray EQ",
-      "icon": null,
+      "icon": "img/tray-eq.svg",
       "description": "Lightweight, free system-wide equalizer for Windows with tray icon and monitor correction (Windhawk mod).",
       "description_pt": "Equalizador gratuito e leve para todo o sistema no Windows, com ícone na bandeja e correção de monitor (mod do Windhawk)."
     }
